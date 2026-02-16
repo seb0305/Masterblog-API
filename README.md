@@ -1,10 +1,9 @@
 # Masterblog-API
 **Production-ready Flask REST API for Blog Post Management with Interactive Frontend & Swagger UI**
 
-![Python](https://www.python.org/)
-![Flask](https://flask.palletsprojects.com/)
-![JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-
+[![Python](https://img.shields.io/badge/Python-3.10%2B-blue)](https://www.python.org/)
+[![Flask](https://img.shields.io/badge/Flask-2.0%2B-blueviolet)](https://flask.palletsprojects.com/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES2023-yellow)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 ## 🎯 Features
 
 | Feature | Description |
